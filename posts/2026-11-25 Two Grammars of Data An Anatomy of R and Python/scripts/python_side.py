@@ -1,4 +1,4 @@
-﻿"""Python side of the comparison.
+﻿﻿"""Python side of the comparison.
 
 Reads data/bench.csv (written by scripts/00_data.R), performs the same tasks as
 the R scripts, and writes

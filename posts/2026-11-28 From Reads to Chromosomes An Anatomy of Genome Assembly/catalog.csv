@@ -1,0 +1,30 @@
+tool,year,lang,algo,input,scope,cite
+Phrap,1995,C,greedy,sanger,genome,Green 1995
+Celera Assembler,2000,C++,olc,sanger,genome,Myers 2000
+Euler,2001,C++,euler,sanger,genome,Pevzner 2001
+Arachne,2002,C++,olc,sanger,genome,Jaffe 2003
+Velvet,2008,C,dbg,short,genome,Zerbino 2008
+ABySS,2009,C++,dbg,short,genome,Simpson 2009
+Ray,2010,C++,dbg,short,metagenome,Boisvert 2010
+ALLPATHS-LG,2011,C++,dbg,short,genome,Gnerre 2011
+SPAdes,2012,C++,dbg,short,genome,Bankevich 2012
+SOAPdenovo2,2012,C,dbg,short,genome,Luo 2012
+IDBA-UD,2012,C++,dbg,short,metagenome,Peng 2012
+SGA,2012,C,string,short,genome,Simpson 2012
+MaSuRCA,2013,C++,hybrid,hybrid,genome,Zimin 2013
+Platanus,2014,C++,dbg,short,genome,Kajitani 2014
+GATB,2014,C++,dbg,short,toolkit,Drezen 2014
+MEGAHIT,2015,C++,dbg,short,metagenome,Li 2015
+miniasm,2016,C,string,long,genome,Li 2016
+Canu,2017,C++,olc,long,genome,Koren 2017
+Unicycler,2017,Python,hybrid,hybrid,bacterial,Wick 2017
+SKESA,2018,C++,dbg,short,bacterial,Souvorov 2018
+Flye,2019,C++,repeatgraph,long,genome,Kolmogorov 2019
+wtdbg2,2019,C,fuzzy,long,genome,Ruan 2020
+NextDenovo,2019,C,olc,long,genome,NextDenovo repo
+Shasta,2019,C++,marker,long,genome,Shafin 2020
+metaFlye,2020,C++,repeatgraph,long,metagenome,Kolmogorov 2020
+hifiasm,2021,C++,string,hifi,genome,Cheng 2021
+Raven,2021,C++,olc,long,genome,Vaser 2021
+Verkko,2021,C++,string,hifi,genome,Rautiainen 2023
+Hifiasm-meta,2022,C++,string,hifi,metagenome,Feng 2022
